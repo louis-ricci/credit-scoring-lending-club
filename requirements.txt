@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+pyarrow
+duckdb>=1.0
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45
+matplotlib>=3.8
+dash>=2.17
+plotly>=5.20
+jupyter

@@ -1,0 +1,247 @@
+{
+  "variables": [
+    "fico_range_low",
+    "annual_inc",
+    "dti",
+    "mort_acc",
+    "ratio_pret_revenu",
+    "home_ownership",
+    "inq_last_6mths",
+    "purpose",
+    "revol_util"
+  ],
+  "regles": {
+    "fico_range_low": [
+      null,
+      665.0,
+      670.0,
+      675.0,
+      680.0,
+      690.0,
+      695.0,
+      705.0,
+      715.0,
+      735.0,
+      null
+    ],
+    "annual_inc": [
+      null,
+      31980.0,
+      40000.0,
+      46000.0,
+      53000.0,
+      60000.0,
+      70000.0,
+      80000.0,
+      94260.20000000016,
+      120000.0,
+      null
+    ],
+    "dti": [
+      null,
+      7.01,
+      9.99,
+      12.37,
+      14.54,
+      16.72,
+      18.96,
+      21.4,
+      24.27,
+      28.05,
+      null
+    ],
+    "mort_acc": [
+      null,
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      null
+    ],
+    "ratio_pret_revenu": [
+      null,
+      0.07272727272727272,
+      0.13125,
+      0.15714285714285714,
+      0.18396516256096673,
+      0.21333333333333335,
+      0.25,
+      0.2903225806451613,
+      0.34624784184285895,
+      null
+    ],
+    "home_ownership": {
+      "MORTGAGE": "MORTGAGE",
+      "RENT": "RENT",
+      "OWN": "OWN",
+      "OTHER": "RENT"
+    },
+    "inq_last_6mths": [
+      null,
+      0.0,
+      1.0,
+      2.0,
+      null
+    ],
+    "purpose": {
+      "debt_consolidation": "debt_consolidation",
+      "credit_card": "credit_card",
+      "home_improvement": "home_improvement",
+      "other": "other",
+      "major_purchase": "major_purchase",
+      "small_business": "small_business",
+      "medical": "medical",
+      "car": "car",
+      "moving": "autres",
+      "vacation": "autres",
+      "house": "autres",
+      "wedding": "autres",
+      "renewable_energy": "autres"
+    },
+    "revol_util": [
+      null,
+      23.8,
+      34.6,
+      42.9,
+      50.0,
+      56.7,
+      63.2,
+      77.5,
+      86.3,
+      null
+    ]
+  },
+  "points": {
+    "fico_range_low": {
+      "(-inf, 665.0]": -9,
+      "(665.0, 670.0]": -7,
+      "(670.0, 675.0]": -5,
+      "(675.0, 680.0]": -4,
+      "(680.0, 690.0]": -1,
+      "(690.0, 695.0]": 1,
+      "(695.0, 705.0]": 4,
+      "(705.0, 715.0]": 8,
+      "(715.0, 735.0]": 13,
+      "(735.0, inf]": 23
+    },
+    "annual_inc": {
+      "(-inf, 31980.0]": -7,
+      "(120000.0, inf]": 7,
+      "(31980.0, 40000.0]": -4,
+      "(40000.0, 46000.0]": -2,
+      "(46000.0, 53000.0]": -1,
+      "(53000.0, 60000.0]": 0,
+      "(60000.0, 70000.0]": 1,
+      "(70000.0, 80000.0]": 2,
+      "(80000.0, 94260.2]": 4,
+      "(94260.2, 120000.0]": 6
+    },
+    "dti": {
+      "(-inf, 7.01]": 5,
+      "(12.37, 14.54]": 3,
+      "(14.54, 16.72]": 1,
+      "(16.72, 18.96]": 0,
+      "(18.96, 21.4]": -1,
+      "(21.4, 24.27]": -3,
+      "(24.27, 28.05]": -5,
+      "(28.05, inf]": -7,
+      "(7.01, 9.99]": 5,
+      "(9.99, 12.37]": 4
+    },
+    "mort_acc": {
+      "(-inf, 0.0]": -2,
+      "(0.0, 1.0]": 0,
+      "(1.0, 2.0]": 1,
+      "(2.0, 3.0]": 2,
+      "(3.0, 5.0]": 3,
+      "(5.0, inf]": 3,
+      "manquant": 0
+    },
+    "ratio_pret_revenu": {
+      "(-inf, 0.0727]": 6,
+      "(0.0727, 0.131]": 4,
+      "(0.131, 0.157]": 3,
+      "(0.157, 0.184]": 2,
+      "(0.184, 0.213]": 1,
+      "(0.213, 0.25]": 0,
+      "(0.25, 0.29]": -3,
+      "(0.29, 0.346]": -6,
+      "(0.346, inf]": -8
+    },
+    "home_ownership": {
+      "MORTGAGE": 2,
+      "OWN": -1,
+      "RENT": -2
+    },
+    "inq_last_6mths": {
+      "(-inf, 0.0]": 5,
+      "(0.0, 1.0]": -2,
+      "(1.0, 2.0]": -7,
+      "(2.0, inf]": -10
+    },
+    "purpose": {
+      "autres": -6,
+      "car": 7,
+      "credit_card": 5,
+      "debt_consolidation": -1,
+      "home_improvement": 5,
+      "major_purchase": 4,
+      "medical": -8,
+      "other": -6,
+      "small_business": -18
+    },
+    "revol_util": {
+      "(-inf, 23.8]": 1,
+      "(23.8, 34.6]": 1,
+      "(34.6, 42.9]": 0,
+      "(42.9, 50.0]": 0,
+      "(50.0, 56.7]": 0,
+      "(56.7, 63.2]": 0,
+      "(63.2, 77.5]": 0,
+      "(77.5, 86.3]": 0,
+      "(86.3, inf]": -1,
+      "manquant": -1
+    }
+  },
+  "points_neutres": {
+    "fico_range_low": 0,
+    "annual_inc": 0,
+    "dti": 0,
+    "mort_acc": 0,
+    "ratio_pret_revenu": 0,
+    "home_ownership": 0,
+    "inq_last_6mths": 0,
+    "purpose": 0,
+    "revol_util": 0
+  },
+  "points_base": 541,
+  "A": 487.1228762045055,
+  "B": 28.85390081777927,
+  "iv": {
+    "loan_amnt": 0.0064,
+    "annual_inc": 0.087,
+    "dti": 0.0475,
+    "delinq_2yrs": 0.0012,
+    "fico_range_low": 0.132,
+    "inq_last_6mths": 0.0284,
+    "open_acc": 0.0002,
+    "pub_rec": 0.002,
+    "revol_bal": 0.0178,
+    "revol_util": 0.0207,
+    "total_acc": 0.0093,
+    "mort_acc": 0.0443,
+    "pub_rec_bankruptcies": 0.0015,
+    "anciennete_emploi": 0.0168,
+    "historique_credit_ans": 0.0199,
+    "ratio_pret_revenu": 0.0431,
+    "purpose": 0.022,
+    "home_ownership": 0.039,
+    "verification_status": 0.0092,
+    "addr_state": 0.0112
+  },
+  "performances_test_2015": {
+    "gini": 0.304,
+    "ks": 0.219
+  }
+}
